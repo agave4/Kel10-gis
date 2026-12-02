@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UHI Jalan Pekanbaru - WebGIS Kelompok 10</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10/ol.css">
+  <link rel="stylesheet" href="https://unpkg.com/ol@10/ol.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>UHI Jalan Pekanbaru</h1>
+      <p>WebGIS suhu, kelembapan, dan vegetasi pada ruas jalan Kota Pekanbaru &middot; Kelompok 10 &middot; Proyek SIG, Politeknik Caltex Riau</p>
+    </div>
+  </header>
+
+  <div id="error" role="alert"></div>
+
+  <main>
+    <aside id="panel">
+      <section>
+        <h2>Layer</h2>
+        <label class="check"><input type="checkbox" id="lyr-titik" checked> Titik survei (point, 20)</label>
+        <label class="check"><input type="checkbox" id="lyr-jalur" checked> Jalur survei (polyline, 4)</label>
+        <label class="check"><input type="checkbox" id="lyr-zona" checked> Kecamatan (polygon, 3)</label>
+        <label class="check"><input type="checkbox" id="lyr-buf"> Buffer 300 m per titik (polygon, 20)</label>
+        <label class="check"><input type="checkbox" id="lyr-area"> Area studi (polygon, 1)</label>
+      </section>
+
+      <section>
+        <h2>Filter titik survei</h2>
+        <h3>Kelas suhu</h3>
+        <div id="f-zona"></div>
+        <h3>Jenis pembangunan</h3>
+        <div id="f-pemb"></div>
+        <h3>Kecamatan</h3>
+        <select id="f-kec" size="4" aria-label="Pilih kecamatan"></select>
+        <h3>Tanggal survei</h3>
+        <select id="f-tgl" aria-label="Pilih tanggal survei"></select>
+        <h3>Suhu minimum: <span id="suhu-val">28 &deg;C</span></h3>
+        <input type="range" id="f-suhu" aria-label="Suhu minimum">
+        <div class="btns">
+          <button id="btn-reset" type="button">Reset filter</button>
+          <button id="btn-fokus" type="button">Fokus Pekanbaru</button>
+          <button id="btn-titik" type="button">Fokus titik survei</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Ringkasan hasil filter</h2>
+        <dl class="sum">
+          <dt>Titik tampil</dt><dd id="sum-n">-</dd>
+          <dt>Suhu rata-rata</dt><dd id="sum-suhu">-</dd>
+          <dt>Kelembapan rata-rata</dt><dd id="sum-hum">-</dd>
+          <dt>Vegetasi rata-rata</dt><dd id="sum-veg">-</dd>
+          <dt>Skor UHI rata-rata</dt><dd id="sum-skor">-</dd>
+        </dl>
+        <table id="tbl">
+          <thead><tr><th>Ruas jalan</th><th class="num">&deg;C</th><th class="num">Skor</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="hint">Klik baris untuk memusatkan peta pada titik.</p>
+      </section>
+
+      <section>
+        <h2>Peta dasar</h2>
+        <select id="f-base" aria-label="Pilih peta dasar">
+          <option value="osm">OpenStreetMap</option>
+          <option value="carto">Carto terang</option>
+          <option value="esri">Citra satelit Esri</option>
+        </select>
+      </section>
+
+      <section>
+        <h2>Legenda</h2>
+        <div id="legend-zona"></div>
+        <div id="legend-ikon"></div>
+        <div class="lg-row"><span class="lg-circ"></span> Ukuran ikon membesar menurut suhu</div>
+        <div class="lg-row"><span class="lg-ring"></span> Lingkaran putus-putus merah: suhu 37 &deg;C atau lebih</div>
+        <div class="lg-row"><span class="lg-line"></span> Jalur survei per hari (urut waktu)</div>
+        <div class="lg-row"><span class="lg-kec"></span> Polygon kecamatan (warna menurut kelas suhu)</div>
+        <div class="lg-row"><span class="lg-zona"></span> Batas area studi</div>
+        <p class="hint">Kelas suhu: sejuk &lt; 30 &deg;C, panas sedang 30&ndash;33 &deg;C, panas tinggi &gt; 33 &deg;C. Polygon kecamatan dibuat dari titik survei yang berada di kecamatan itu, dan kelasnya dihitung dari suhu rata-rata titik anggotanya. Skor UHI makin tinggi berarti makin panas, kering, dan minim vegetasi.</p>
+      </section>
+    </aside>
+
+    <div id="map"></div>
+  </main>
+
+  <div id="popup" class="popup">
+    <a href="#" id="popup-close" class="popup-close" aria-label="Tutup">&times;</a>
+    <div id="popup-body"></div>
+  </div>
+
+  <script src="data/data.js"></script>
+  <script src="js/logic.js"></script>
+  <script>
+    /* Muat OpenLayers dari CDN (cadangan: unpkg), lalu jalankan aplikasi. */
+    (function () {
+      var urls = ['https://cdn.jsdelivr.net/npm/ol@10/dist/ol.js', 'https://unpkg.com/ol@10/dist/ol.js'];
+      function load(i) {
+        if (i >= urls.length) { var s = document.createElement('script'); s.src = 'js/app.js'; document.body.appendChild(s); return; }
+        var sc = document.createElement('script');
+        sc.src = urls[i];
+        sc.onload = function () { var s = document.createElement('script'); s.src = 'js/app.js'; document.body.appendChild(s); };
+        sc.onerror = function () { load(i + 1); };
+        document.body.appendChild(sc);
+      }
+      load(0);
+    })();
+  </script>
+</body>
+</html>

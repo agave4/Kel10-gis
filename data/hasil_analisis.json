@@ -1,0 +1,687 @@
+{
+ "type": "FeatureCollection",
+ "name": "hasil_analisis",
+ "ringkasan": {
+  "metode": [
+   "Pengelompokan titik menurut kecamatan (3 kecamatan) dan pembuatan polygon kecamatan",
+   "Buffer 300 m per titik dan buffer 200 m untuk poligon zona",
+   "Spatial Query (titik dalam polygon kecamatan; titik tetangga dalam radius 1000 m)",
+   "Spatial Join (rata-rata atribut per kecamatan)",
+   "Skor UHI dan klasifikasi zona panas"
+  ],
+  "parameter": {
+   "bobot": {
+    "suhu": 0.5,
+    "kelembapan_rendah": 0.25,
+    "vegetasi_rendah": 0.25
+   },
+   "rentang_normalisasi": {
+    "suhu": [
+     28.0,
+     40.0
+    ],
+    "kelembapan": [
+     59.0,
+     93.0
+    ],
+    "vegetasi": [
+     2,
+     6
+    ]
+   },
+   "klasifikasi_suhu_rata2": {
+    "Zona Sejuk": "< 30 C",
+    "Zona Panas Sedang": "30 - 33 C",
+    "Zona Panas Tinggi": "> 33 C"
+   },
+   "buffer_titik_m": 300,
+   "buffer_zona_m": 200,
+   "radius_tetangga_m": 1000,
+   "jumlah_kecamatan": 3
+  },
+  "area_studi": {
+   "luas_ha": 2385.2,
+   "jumlah_titik": 20
+  },
+  "statistik_titik": {
+   "suhu_min": 28.0,
+   "suhu_max": 40.0,
+   "suhu_rata2": 32.9,
+   "kelembapan_min": 59.0,
+   "kelembapan_max": 93.0,
+   "kelembapan_rata2": 65.3,
+   "vegetasi_rata2": 3.83,
+   "skor_uhi_rata2": 55.0,
+   "korelasi_vegetasi_suhu": 0.15
+  },
+  "per_hari_survei": {
+   "2026-10-03": {
+    "jumlah": 5,
+    "suhu_rata2": 33.8,
+    "jam": "12:33-13:03"
+   },
+   "2026-10-04": {
+    "jumlah": 3,
+    "suhu_rata2": 32.7,
+    "jam": "13:46-14:00"
+   },
+   "2026-10-05": {
+    "jumlah": 3,
+    "suhu_rata2": 28.3,
+    "jam": "16:09-16:18"
+   },
+   "2026-10-06": {
+    "jumlah": 9,
+    "suhu_rata2": 34.0,
+    "jam": "10:39-11:16"
+   }
+  },
+  "per_pembangunan": {
+   "Perdagangan": {
+    "jml_titik": 6,
+    "suhu_avg": 32.67,
+    "suhu_min": 32.0,
+    "suhu_max": 33.0,
+    "kelembapan_avg": 66.17,
+    "vegetasi_avg": 3.33,
+    "lebar_avg": 6.66,
+    "skor_uhi": 55.9,
+    "zona_panas": "Zona Panas Sedang"
+   },
+   "Permukiman": {
+    "jml_titik": 14,
+    "suhu_avg": 33.0,
+    "suhu_min": 28.0,
+    "suhu_max": 40.0,
+    "kelembapan_avg": 64.93,
+    "vegetasi_avg": 4.08,
+    "lebar_avg": 5.12,
+    "skor_uhi": 53.5,
+    "zona_panas": "Zona Panas Sedang"
+   }
+  },
+  "per_kecamatan": [
+   {
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "luas_ha": 1031.3,
+    "jml_titik": 14,
+    "suhu_avg": 33.21,
+    "suhu_min": 28.0,
+    "suhu_max": 40.0,
+    "kelembapan_avg": 66.0,
+    "vegetasi_avg": 4,
+    "lebar_avg": 5.47,
+    "skor_uhi": 54.1,
+    "zona_panas": "Zona Panas Tinggi"
+   },
+   {
+    "kecamatan": "Kecamatan Senapelan",
+    "luas_ha": 37.1,
+    "jml_titik": 3,
+    "suhu_avg": 31.67,
+    "suhu_min": 31.0,
+    "suhu_max": 32.0,
+    "kelembapan_avg": 61.33,
+    "vegetasi_avg": 3.67,
+    "lebar_avg": 6.76,
+    "skor_uhi": 53.1,
+    "zona_panas": "Zona Panas Sedang"
+   },
+   {
+    "kecamatan": "Kecamatan Lima Puluh",
+    "luas_ha": 179.5,
+    "jml_titik": 3,
+    "suhu_avg": 32.67,
+    "suhu_min": 32.0,
+    "suhu_max": 33.0,
+    "kelembapan_avg": 66.0,
+    "vegetasi_avg": 3.33,
+    "lebar_avg": 4.95,
+    "skor_uhi": 56.0,
+    "zona_panas": "Zona Panas Sedang"
+   }
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.423237,
+     0.572341
+    ]
+   },
+   "properties": {
+    "id": "T01",
+    "nama": "Patria Sari",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 37.0,
+    "kelembapan_persen": 62.0,
+    "vegetasi": 6,
+    "skor_uhi": 60.3,
+    "peringkat_skor": 6,
+    "zona_panas": "Zona Panas Tinggi",
+    "selisih_suhu_dari_rata2_kecamatan_c": 3.79,
+    "titik_dalam_1km": 3,
+    "suhu_rata2_tetangga_1km_c": 33.0,
+    "titik_terdekat": "Kartika Sari",
+    "jarak_titik_terdekat_m": 337
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.422182,
+     0.58546
+    ]
+   },
+   "properties": {
+    "id": "T02",
+    "nama": "Jalan Barito Sari",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 93.0,
+    "vegetasi": 3,
+    "skor_uhi": 39.6,
+    "peringkat_skor": 17,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 0,
+    "suhu_rata2_tetangga_1km_c": null,
+    "titik_terdekat": "Jalan Umban Sari",
+    "jarak_titik_terdekat_m": 1353
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.419167,
+     0.573677
+    ]
+   },
+   "properties": {
+    "id": "T03",
+    "nama": "Jalan Umban Sari",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 66.0,
+    "vegetasi": 5,
+    "skor_uhi": 46.9,
+    "peringkat_skor": 15,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 3,
+    "suhu_rata2_tetangga_1km_c": 34.33,
+    "titik_terdekat": "Kartika Sari",
+    "jarak_titik_terdekat_m": 467
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.421264,
+     0.57004
+    ]
+   },
+   "properties": {
+    "id": "T04",
+    "nama": "Kartika Sari",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 61.0,
+    "vegetasi": 3,
+    "skor_uhi": 63.1,
+    "peringkat_skor": 4,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 3,
+    "suhu_rata2_tetangga_1km_c": 34.33,
+    "titik_terdekat": "Patria Sari",
+    "jarak_titik_terdekat_m": 337
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.422069,
+     0.565205
+    ]
+   },
+   "properties": {
+    "id": "T05",
+    "nama": "Jalan Arwana",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 61.0,
+    "vegetasi": 6,
+    "skor_uhi": 44.4,
+    "peringkat_skor": 16,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 3,
+    "suhu_rata2_tetangga_1km_c": 34.33,
+    "titik_terdekat": "Kartika Sari",
+    "jarak_titik_terdekat_m": 545
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452024,
+     0.530689
+    ]
+   },
+   "properties": {
+    "id": "T06",
+    "nama": "Tanjung Datuk Street",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Lima Puluh",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 68.0,
+    "vegetasi": 4,
+    "skor_uhi": 51.7,
+    "peringkat_skor": 12,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": 0.33,
+    "titik_dalam_1km": 0,
+    "suhu_rata2_tetangga_1km_c": null,
+    "titik_terdekat": "Jalan Rokan",
+    "jarak_titik_terdekat_m": 1277
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.46135,
+     0.537396
+    ]
+   },
+   "properties": {
+    "id": "T07",
+    "nama": "Jalan Rokan",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Lima Puluh",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 65.0,
+    "vegetasi": 3,
+    "skor_uhi": 60.2,
+    "peringkat_skor": 7,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": 0.33,
+    "titik_dalam_1km": 0,
+    "suhu_rata2_tetangga_1km_c": null,
+    "titik_terdekat": "Jalan Bambu Kuning",
+    "jarak_titik_terdekat_m": 1245
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.469946,
+     0.530214
+    ]
+   },
+   "properties": {
+    "id": "T08",
+    "nama": "Jalan Bambu Kuning",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Lima Puluh",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 65.0,
+    "vegetasi": 3,
+    "skor_uhi": 56.0,
+    "peringkat_skor": 10,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.67,
+    "titik_dalam_1km": 0,
+    "suhu_rata2_tetangga_1km_c": null,
+    "titik_terdekat": "Jalan Rokan",
+    "jarak_titik_terdekat_m": 1245
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.450282,
+     0.569714
+    ]
+   },
+   "properties": {
+    "id": "T09",
+    "nama": "Jalan Pramuka",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 28.0,
+    "kelembapan_persen": 65.0,
+    "vegetasi": 4,
+    "skor_uhi": 33.1,
+    "peringkat_skor": 19,
+    "zona_panas": "Zona Sejuk",
+    "selisih_suhu_dari_rata2_kecamatan_c": -5.21,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 34.5,
+    "titik_terdekat": "Jalan Sembilang",
+    "jarak_titik_terdekat_m": 478
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.454856,
+     0.568747
+    ]
+   },
+   "properties": {
+    "id": "T10",
+    "nama": "Jalan Perkasa",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 29.0,
+    "kelembapan_persen": 79.0,
+    "vegetasi": 5,
+    "skor_uhi": 20.7,
+    "peringkat_skor": 20,
+    "zona_panas": "Zona Sejuk",
+    "selisih_suhu_dari_rata2_kecamatan_c": -4.21,
+    "titik_dalam_1km": 4,
+    "suhu_rata2_tetangga_1km_c": 32.25,
+    "titik_terdekat": "Jalan Pramuka",
+    "jarak_titik_terdekat_m": 520
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.462072,
+     0.567624
+    ]
+   },
+   "properties": {
+    "id": "T11",
+    "nama": "Jalan Limbungan",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 28.0,
+    "kelembapan_persen": 80.0,
+    "vegetasi": 2,
+    "skor_uhi": 34.6,
+    "peringkat_skor": 18,
+    "zona_panas": "Zona Sejuk",
+    "selisih_suhu_dari_rata2_kecamatan_c": -5.21,
+    "titik_dalam_1km": 1,
+    "suhu_rata2_tetangga_1km_c": 29.0,
+    "titik_terdekat": "Jalan Perkasa",
+    "jarak_titik_terdekat_m": 812
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.448807,
+     0.56568
+    ]
+   },
+   "properties": {
+    "id": "T12",
+    "nama": "Jalan Sembilang",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 40.0,
+    "kelembapan_persen": 60.0,
+    "vegetasi": 3,
+    "skor_uhi": 93.0,
+    "peringkat_skor": 2,
+    "zona_panas": "Zona Panas Tinggi",
+    "selisih_suhu_dari_rata2_kecamatan_c": 6.79,
+    "titik_dalam_1km": 4,
+    "suhu_rata2_tetangga_1km_c": 32.5,
+    "titik_terdekat": "Jalan Pramuka",
+    "jarak_titik_terdekat_m": 478
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.45303,
+     0.560755
+    ]
+   },
+   "properties": {
+    "id": "T13",
+    "nama": "Jalan Teluk Leok",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 60.0,
+    "vegetasi": null,
+    "skor_uhi": 60.1,
+    "peringkat_skor": 8,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 3,
+    "suhu_rata2_tetangga_1km_c": 36.33,
+    "titik_terdekat": "Jalan Terminal Lama",
+    "jarak_titik_terdekat_m": 171
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.451636,
+     0.560108
+    ]
+   },
+   "properties": {
+    "id": "T14",
+    "nama": "Jalan Terminal Lama",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 40.0,
+    "kelembapan_persen": 59.0,
+    "vegetasi": null,
+    "skor_uhi": 100.0,
+    "peringkat_skor": 1,
+    "zona_panas": "Zona Panas Tinggi",
+    "selisih_suhu_dari_rata2_kecamatan_c": 6.79,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 36.5,
+    "titik_terdekat": "Jalan Teluk Leok",
+    "jarak_titik_terdekat_m": 171
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.432109,
+     0.563832
+    ]
+   },
+   "properties": {
+    "id": "T15",
+    "nama": "Jalan Semarang",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 59.0,
+    "vegetasi": 3,
+    "skor_uhi": 64.6,
+    "peringkat_skor": 3,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 32.5,
+    "titik_terdekat": "Jalan Yos Sudarso",
+    "jarak_titik_terdekat_m": 256
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.432549,
+     0.561573
+    ]
+   },
+   "properties": {
+    "id": "T16",
+    "nama": "Jalan Yos Sudarso",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 59.0,
+    "vegetasi": 5,
+    "skor_uhi": 52.1,
+    "peringkat_skor": 11,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.21,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 32.5,
+    "titik_terdekat": "Jalan Semarang",
+    "jarak_titik_terdekat_m": 256
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.43386,
+     0.559305
+    ]
+   },
+   "properties": {
+    "id": "T17",
+    "nama": "Jalan Sekolah",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 60.0,
+    "vegetasi": 3,
+    "skor_uhi": 59.7,
+    "peringkat_skor": 9,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -1.21,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 33.0,
+    "titik_terdekat": "Jalan Yos Sudarso",
+    "jarak_titik_terdekat_m": 291
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.439407,
+     0.538447
+    ]
+   },
+   "properties": {
+    "id": "T18",
+    "nama": "Jalan Senapelan",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Senapelan",
+    "suhu_c": 31.0,
+    "kelembapan_persen": 59.0,
+    "vegetasi": 4,
+    "skor_uhi": 50.0,
+    "peringkat_skor": 13,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": -0.67,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 32.0,
+    "titik_terdekat": "Jalan Kesehatan",
+    "jarak_titik_terdekat_m": 208
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.442816,
+     0.53868
+    ]
+   },
+   "properties": {
+    "id": "T19",
+    "nama": "Jalan Kota Baru",
+    "pembangunan": "Perdagangan",
+    "kecamatan": "Kecamatan Senapelan",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 59.0,
+    "vegetasi": 3,
+    "skor_uhi": 60.4,
+    "peringkat_skor": 5,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": 0.33,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 31.5,
+    "titik_terdekat": "Jalan Senapelan",
+    "jarak_titik_terdekat_m": 380
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.439402,
+     0.536581
+    ]
+   },
+   "properties": {
+    "id": "T20",
+    "nama": "Jalan Kesehatan",
+    "pembangunan": "Permukiman",
+    "kecamatan": "Kecamatan Senapelan",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 66.0,
+    "vegetasi": 4,
+    "skor_uhi": 49.0,
+    "peringkat_skor": 14,
+    "zona_panas": "Zona Panas Sedang",
+    "selisih_suhu_dari_rata2_kecamatan_c": 0.33,
+    "titik_dalam_1km": 2,
+    "suhu_rata2_tetangga_1km_c": 31.5,
+    "titik_terdekat": "Jalan Senapelan",
+    "jarak_titik_terdekat_m": 208
+   }
+  }
+ ]
+}

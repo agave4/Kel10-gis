@@ -1,0 +1,526 @@
+{
+ "type": "FeatureCollection",
+ "name": "titik_survei",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.423237,
+     0.572341
+    ]
+   },
+   "properties": {
+    "id": "T01",
+    "nama": "Patria Sari",
+    "waktu_survei": "2026-10-03T12:33:33+07:00",
+    "tanggal_survei": "2026-10-03",
+    "jam_survei": "12:33",
+    "suhu_c": 37.0,
+    "kelembapan_persen": 62.0,
+    "lebar_jalan_m": 3.26,
+    "panjang_jalan_m": 1830.0,
+    "vegetasi": 6,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 14.43,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.422182,
+     0.58546
+    ]
+   },
+   "properties": {
+    "id": "T02",
+    "nama": "Jalan Barito Sari",
+    "waktu_survei": "2026-10-03T12:42:38+07:00",
+    "tanggal_survei": "2026-10-03",
+    "jam_survei": "12:42",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 93.0,
+    "lebar_jalan_m": 7.4,
+    "panjang_jalan_m": 600.0,
+    "vegetasi": 3,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 34.29,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.419167,
+     0.573677
+    ]
+   },
+   "properties": {
+    "id": "T03",
+    "nama": "Jalan Umban Sari",
+    "waktu_survei": "2026-10-03T12:52:13+07:00",
+    "tanggal_survei": "2026-10-03",
+    "jam_survei": "12:52",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 66.0,
+    "lebar_jalan_m": 4.76,
+    "panjang_jalan_m": 1000.0,
+    "vegetasi": 5,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 23.24,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.421264,
+     0.57004
+    ]
+   },
+   "properties": {
+    "id": "T04",
+    "nama": "Kartika Sari",
+    "waktu_survei": "2026-10-03T12:59:17+07:00",
+    "tanggal_survei": "2026-10-03",
+    "jam_survei": "12:59",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 61.0,
+    "lebar_jalan_m": 4.58,
+    "panjang_jalan_m": 380.0,
+    "vegetasi": 3,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 14.45,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.422069,
+     0.565205
+    ]
+   },
+   "properties": {
+    "id": "T05",
+    "nama": "Jalan Arwana",
+    "waktu_survei": "2026-10-03T13:03:46+07:00",
+    "tanggal_survei": "2026-10-03",
+    "jam_survei": "13:03",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 61.0,
+    "lebar_jalan_m": 2.98,
+    "panjang_jalan_m": 600.0,
+    "vegetasi": 6,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 7.77,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452024,
+     0.530689
+    ]
+   },
+   "properties": {
+    "id": "T06",
+    "nama": "Tanjung Datuk Street",
+    "waktu_survei": "2026-10-04T13:46:44+07:00",
+    "tanggal_survei": "2026-10-04",
+    "jam_survei": "13:46",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 68.0,
+    "lebar_jalan_m": 6.71,
+    "panjang_jalan_m": 352.0,
+    "vegetasi": 4,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 17.38,
+    "kecamatan": "Kecamatan Lima Puluh",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.46135,
+     0.537396
+    ]
+   },
+   "properties": {
+    "id": "T07",
+    "nama": "Jalan Rokan",
+    "waktu_survei": "2026-10-04T13:54:07+07:00",
+    "tanggal_survei": "2026-10-04",
+    "jam_survei": "13:54",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 65.0,
+    "lebar_jalan_m": 4.3,
+    "panjang_jalan_m": 726.0,
+    "vegetasi": 3,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 16.65,
+    "kecamatan": "Kecamatan Lima Puluh",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.469946,
+     0.530214
+    ]
+   },
+   "properties": {
+    "id": "T08",
+    "nama": "Jalan Bambu Kuning",
+    "waktu_survei": "2026-10-04T14:00:19+07:00",
+    "tanggal_survei": "2026-10-04",
+    "jam_survei": "14:00",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 65.0,
+    "lebar_jalan_m": 3.85,
+    "panjang_jalan_m": 957.0,
+    "vegetasi": 3,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 10.99,
+    "kecamatan": "Kecamatan Lima Puluh",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.450282,
+     0.569714
+    ]
+   },
+   "properties": {
+    "id": "T09",
+    "nama": "Jalan Pramuka",
+    "waktu_survei": "2026-10-05T16:09:37+07:00",
+    "tanggal_survei": "2026-10-05",
+    "jam_survei": "16:09",
+    "suhu_c": 28.0,
+    "kelembapan_persen": 65.0,
+    "lebar_jalan_m": 4.85,
+    "panjang_jalan_m": 4600.0,
+    "vegetasi": 4,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 11.91,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.454856,
+     0.568747
+    ]
+   },
+   "properties": {
+    "id": "T10",
+    "nama": "Jalan Perkasa",
+    "waktu_survei": "2026-10-05T16:14:18+07:00",
+    "tanggal_survei": "2026-10-05",
+    "jam_survei": "16:14",
+    "suhu_c": 29.0,
+    "kelembapan_persen": 79.0,
+    "lebar_jalan_m": 4.0,
+    "panjang_jalan_m": 2100.0,
+    "vegetasi": 5,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 14.28,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": "https://drive.google.com/drive/folders/1mkKaWd-40s9ZExzRP9akSfmoTNmPvkda?usp=sharing"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.462072,
+     0.567624
+    ]
+   },
+   "properties": {
+    "id": "T11",
+    "nama": "Jalan Limbungan",
+    "waktu_survei": "2026-10-05T16:18:50+07:00",
+    "tanggal_survei": "2026-10-05",
+    "jam_survei": "16:18",
+    "suhu_c": 28.0,
+    "kelembapan_persen": 80.0,
+    "lebar_jalan_m": 4.85,
+    "panjang_jalan_m": 4600.0,
+    "vegetasi": 2,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 5.54,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.448807,
+     0.56568
+    ]
+   },
+   "properties": {
+    "id": "T12",
+    "nama": "Jalan Sembilang",
+    "waktu_survei": "2026-10-06T10:39:36+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "10:39",
+    "suhu_c": 40.0,
+    "kelembapan_persen": 60.0,
+    "lebar_jalan_m": 7.8,
+    "panjang_jalan_m": 1600.0,
+    "vegetasi": 3,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 8.04,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.45303,
+     0.560755
+    ]
+   },
+   "properties": {
+    "id": "T13",
+    "nama": "Jalan Teluk Leok",
+    "waktu_survei": "2026-10-06T10:47:05+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "10:47",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 60.0,
+    "lebar_jalan_m": 3.29,
+    "panjang_jalan_m": 2900.0,
+    "vegetasi": null,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 8.09,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.451636,
+     0.560108
+    ]
+   },
+   "properties": {
+    "id": "T14",
+    "nama": "Jalan Terminal Lama",
+    "waktu_survei": "2026-10-06T10:49:18+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "10:49",
+    "suhu_c": 40.0,
+    "kelembapan_persen": 59.0,
+    "lebar_jalan_m": 6.46,
+    "panjang_jalan_m": 1100.0,
+    "vegetasi": null,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 9.22,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.432109,
+     0.563832
+    ]
+   },
+   "properties": {
+    "id": "T15",
+    "nama": "Jalan Semarang",
+    "waktu_survei": "2026-10-06T10:59:27+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "10:59",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 59.0,
+    "lebar_jalan_m": 3.84,
+    "panjang_jalan_m": 327.0,
+    "vegetasi": 3,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 7.59,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.432549,
+     0.561573
+    ]
+   },
+   "properties": {
+    "id": "T16",
+    "nama": "Jalan Yos Sudarso",
+    "waktu_survei": "2026-10-06T11:01:36+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "11:01",
+    "suhu_c": 33.0,
+    "kelembapan_persen": 59.0,
+    "lebar_jalan_m": 12.45,
+    "panjang_jalan_m": 8320.0,
+    "vegetasi": 5,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 7.98,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.43386,
+     0.559305
+    ]
+   },
+   "properties": {
+    "id": "T17",
+    "nama": "Jalan Sekolah",
+    "waktu_survei": "2026-10-06T11:02:51+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "11:02",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 60.0,
+    "lebar_jalan_m": 6.06,
+    "panjang_jalan_m": 1800.0,
+    "vegetasi": 3,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 9.45,
+    "kecamatan": "Kecamatan Rumbai Pesisir",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.439407,
+     0.538447
+    ]
+   },
+   "properties": {
+    "id": "T18",
+    "nama": "Jalan Senapelan",
+    "waktu_survei": "2026-10-06T11:08:37+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "11:08",
+    "suhu_c": 31.0,
+    "kelembapan_persen": 59.0,
+    "lebar_jalan_m": 9.18,
+    "panjang_jalan_m": 500.0,
+    "vegetasi": 4,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 10.59,
+    "kecamatan": "Kecamatan Senapelan",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.442816,
+     0.53868
+    ]
+   },
+   "properties": {
+    "id": "T19",
+    "nama": "Jalan Kota Baru",
+    "waktu_survei": "2026-10-06T11:12:02+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "11:12",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 59.0,
+    "lebar_jalan_m": 5.19,
+    "panjang_jalan_m": 400.0,
+    "vegetasi": 3,
+    "pembangunan": "Perdagangan",
+    "elevasi_m": 11.1,
+    "kecamatan": "Kecamatan Senapelan",
+    "foto": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.439402,
+     0.536581
+    ]
+   },
+   "properties": {
+    "id": "T20",
+    "nama": "Jalan Kesehatan",
+    "waktu_survei": "2026-10-06T11:16:16+07:00",
+    "tanggal_survei": "2026-10-06",
+    "jam_survei": "11:16",
+    "suhu_c": 32.0,
+    "kelembapan_persen": 66.0,
+    "lebar_jalan_m": 5.91,
+    "panjang_jalan_m": 350.0,
+    "vegetasi": 4,
+    "pembangunan": "Permukiman",
+    "elevasi_m": 12.75,
+    "kecamatan": "Kecamatan Senapelan",
+    "foto": null
+   }
+  }
+ ]
+}
